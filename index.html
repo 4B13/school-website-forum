@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Discussion Forum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>School Discussion Forum</h1>
+
+    <div id="new-thread-section">
+        <h2>Create New Discussion</h2>
+        <form id="new-thread-form">
+            <div class="form-group">
+                <label for="thread-title">Thread Title:</label>
+                <input type="text" id="thread-title" name="thread-title" required>
+            </div>
+            <div class="form-group">
+                <label for="thread-content">Your Post:</label>
+                <textarea id="thread-content" name="thread-content" rows="4" required></textarea>
+            </div>
+            <button type="submit">Create Thread</button>
+        </form>
+    </div>
+
+    <div id="discussion-threads">
+        <h2>Discussion Threads</h2>
+        <!-- Discussion threads will be loaded here dynamically -->
+        <div class="thread">
+            <h3>Example Discussion Thread 1</h3>
+            <p class="post-content">This is a sample discussion thread. More content can be added here.</p>
+            <div class="comments-section">
+                <h4>Comments</h4>
+                <div class="comment">
+                    <strong>User A:</strong> This is a sample comment.
+                </div>
+                <div class="comment">
+                    <strong>User B:</strong> Another sample comment.
+                </div>
+                <!-- More comments can be loaded here -->
+            </div>
+            <button class="view-thread-button">View Thread</button>
+        </div>
+        <div class="thread">
+            <h3>Example Discussion Thread 2</h3>
+            <p class="post-content">Another sample thread for demonstration purposes.</p>
+            <div class="comments-section">
+                <h4>Comments</h4>
+                <div class="comment">
+                    <strong>User C:</strong> This thread is interesting.
+                </div>
+                <!-- More comments can be loaded here -->
+            </div>
+            <button class="view-thread-button">View Thread</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
